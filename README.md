@@ -57,5 +57,5 @@ O motor validou **120.091 cestos de compras** e encontrou regras de associação
 2. Carregue os ficheiros para a raiz do seu ambiente (ex: Google Colab).
 3. Execute o script principal de PySpark contido neste repositório. O processo inicializará a sessão, transformará as camadas e imprimirá o dataframe de regras geradas (Camada Ouro).
 
-## 🔮 Próximos Passos
-* Conectar a base `.csv` final ("regras de recomendação") a uma ferramenta de Business Intelligence (Power BI) para modelar um *dashboard* interativo com métricas em DAX, permitindo à equipa de marketing simular as recomendações de forma visual.
+<img width="1415" height="768" alt="pysparkgooglecolab" src="https://github.com/user-attachments/assets/5c8f1328-f8ea-46f3-91f2-ebcc786bd185" />
+
